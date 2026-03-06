@@ -22,7 +22,7 @@
     "prisma:push": "prisma db push"
   },
   "dependencies": {
-    "@apollo/server": "^4.10.4",
+    "@apollo/server": "^5.4.0",
     "@aws-sdk/client-s3": "^3.614.0",
     "@nestjs/apollo": "^12.2.0",
     "@nestjs/common": "^10.0.0",
@@ -37,7 +37,7 @@
     "@types/passport-jwt": "^4.0.1",
     "@types/passport-local": "^1.0.38",
     "apollo-server-express": "^3.13.0",
-    "aws-sdk": "^2.1659.0",
+    "aws-sdk": "^2.1693.0",
     "bcrypt": "^5.1.1",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.1",
